@@ -18,4 +18,4 @@
 
 ## Önemli
 
-Uygulama canlı Firebase hizmetine bağlanır. Test ederken hassas veya gerçek finansal veriler girmeyin. Windows paketindeki özel imza anahtarı (`.pfx`) yayımlanmamıştır.
+Hesabınızla giriş yaptığınızda verileriniz Firebase üzerinden eşitlenir. Windows paketindeki özel imza anahtarı (`.pfx`) yayımlanmamıştır.
